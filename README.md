@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://jayisampelliwar.in"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/jay-isampelliwar21/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/jay-isampelliwar18/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=jay-isampelliwar&color=555555&style=flat-square&label=Profile+views" />
 </p>
 
